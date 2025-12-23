@@ -1,0 +1,17 @@
+{
+    "name": "Advent of Code 2025",
+    "image": "mcr.microsoft.com/vscode/devcontainers/python:3.13",
+    "features": {
+        "python": "latest",
+        "git": "latest"
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "python.pythonPath": "/usr/local/bin/python"
+            }
+        }
+    },
+    "postCreateCommand": "pip install -r requirements.txt",
+    "remoteUser": "vscode"
+}
